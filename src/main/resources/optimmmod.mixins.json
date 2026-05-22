@@ -1,0 +1,19 @@
+{
+    "required": true,
+    "minVersion": "0.8",
+    "package": "com.optimmmod.mixin",
+    "compatibilityLevel": "JAVA_21",
+    "refmap": "optimmmod.refmap.json",
+    "mixins": [
+      "EntityMixin",
+      "LevelBlockEntityMixin",
+      "ServerLevelMixin"
+    ],
+    "client": [
+      "LevelRendererMixin",
+      "ParticleEngineMixin"
+    ],
+    "injectors": {
+      "defaultRequire": 0
+    }
+  }

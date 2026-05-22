@@ -1,0 +1,31 @@
+# Gradle
+.gradle/
+build/
+run/
+run-data/
+
+# Eclipse
+.settings/
+.classpath
+.project
+
+# IntelliJ IDEA
+*.iml
+*.ipr
+*.iws
+.idea/
+out/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Generated resources
+src/generated/
+
+# Logs
+*.log
+
+# gradle-wrapper.jar intentionally committed for CI builds
